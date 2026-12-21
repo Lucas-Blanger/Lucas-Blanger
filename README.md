@@ -13,14 +13,14 @@
 <table align="center">
 <tr>
 <td align="center" width="250px">
-
 <h3>🖥️ Frontend</h3>
 
 <p>
-<img height="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-<img height="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-<img height="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-<img height="45" src="https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg" alt="JavaScript">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React">
 </p>
 
 </td>
@@ -30,10 +30,10 @@
 <h3>🛠️ Backend</h3>
 
 <p>
-<img height="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-<img height="45" src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-original.svg">
-<img height="45" src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original.svg">
-<img height="45" src="https://github.com/devicons/devicon/blob/master/icons/php/php-original.svg">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java">
 </p>
 
 </td>
@@ -43,11 +43,12 @@
 <h3>🧩 Frameworks</h3>
 
 <p>
-<img height="45" src="https://github.com/devicons/devicon/blob/master/icons/django/django-plain.svg">
-<img height="45" src="https://github.com/devicons/devicon/blob/master/icons/flask/flask-original.svg">
-<img height="40" src="https://github.com/devicons/devicon/blob/master/icons/fastapi/fastapi-original.svg">
-<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg">
-<img height="40" src="https://github.com/devicons/devicon/blob/master/icons/laravel/laravel-original.svg">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" alt="Django">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" alt="Flask">
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="FastAPI">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" alt="Express">
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel">
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Boot">
 </p>
 
 </td>
@@ -59,10 +60,10 @@
 <h3>📊 Data Analysis & ML</h3>
 
 <p>
-<img height="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg">
-<img height="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg">
-<img height="45" src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg">
-<img height="45" src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy">
+  <img height="45" src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg" alt="Matplotlib">
+  <img height="45" src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-learn">
 </p>
 
 </td>
@@ -72,9 +73,10 @@
 <h3>🗄️ Database</h3>
 
 <p>
-<img height="45" src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg">
-<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg">
-<img height="45" src="https://github.com/devicons/devicon/blob/v2.17.0/icons/redis/redis-original.svg">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis">
 </p>
 
 </td>
@@ -84,10 +86,10 @@
 <h3>⚙️ DevOps & Tools</h3>
 
 <p>
-<img height="45" src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-plain.svg">
-<img height="45" src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg">
-<img height="45" src="https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg">
-<img height="45" src="https://github.com/devicons/devicon/blob/master/icons/kubernetes/kubernetes-original.svg">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg" alt="Docker">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes">
 </p>
 
 </td>
